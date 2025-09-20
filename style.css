@@ -1,0 +1,117 @@
+body {
+font-family: Arial, sans-serif;
+background-color: #aaa6c8;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+margin: 0;
+}
+
+.todo-container {
+    background: #82a6c6;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0.1);
+    width: 400px;
+    max-width: 90%;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    flex-grow: 1;
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #5907c6;
+    font-size: 16px;
+}
+
+#addTaskBtn {
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: wheat;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+#addTaskBtn:hover {
+    background-color: #0056b3;
+}
+
+#taskList {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+
+#taskList li {
+    background: hsl(210, 67%, 28%);
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+#taskList li:hover {
+    background: #e9ecef;
+    transform:translateY (ß2px);
+}
+
+#taskList li.completed {
+    text-decoration: line-through;
+    color: #888;
+    background: #e9ecef;
+}
+.filter-container {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.filter-container button {
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    background-color: lch(53.25% 47.02 269.04);
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 0 5px;
+    transition: background-color 0.2s;
+}
+
+.filter-container button.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+.filter-container button:hover {
+    background-color: #ddd;
+}
+
+#taskList li.editing {
+    background-color: #fffacd; /* Visuelles Feedback für Bearbeitungsmodus */
+}
+
+#taskList li .edit-input {
+    flex-grow: 1;
+    padding: 8px;
+    border: 1px solid #007bff;
+    border-radius: 5px;
+}
+           
